@@ -1,0 +1,42 @@
+# Build artifacts
+*.o
+*.elf
+*.hex
+*.map
+*.lst
+*.lss
+*.sym
+*.eep
+*.bin
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# AVR specific
+*.d
+*.i
+*.s
+
+# Makefile generated files
+*.dep
